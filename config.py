@@ -1,0 +1,1 @@
+hf_API_key = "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"
